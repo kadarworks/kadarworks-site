@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fb">
+  <meta name="description" content="KadarWorks makes customizable assets and tools for Unity. Browse the catalog, preview the Horror Main Menu UI Pack, and get setup help.">
+  <meta property="og:title" content="KadarWorks · Unity Assets">
+  <meta property="og:description" content="Customizable Unity assets and tools for indie game developers.">
+  <meta property="og:type" content="website">
+  <title>KadarWorks · Unity Assets</title>
+  <link rel="icon" type="image/webp" href="./assets/images/mascot.webp">
+  <script src="./assets/site.js"></script>
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="KadarWorks home">
+        <span class="wordmark-icon" aria-hidden="true">
+          <img src="./assets/images/mascot.webp" alt="" width="1122" height="1402">
+        </span>
+        <span>Kadar<span class="wordmark-accent">Works</span></span>
+      </a>
+      <div class="header-actions">
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#assets">Assets</a>
+          <a href="#support">Support</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" hidden>
+          <span class="theme-track" aria-hidden="true"></span>
+          <span>Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">
+          <span>Game assets</span>
+          <span class="hero-accent">for Unity.</span>
+        </h1>
+        <p>I create customizable tools and asset packs for indie game developers.</p>
+        <a class="button button-primary" href="https://assetstore.unity.com/publishers/168130">Unity Asset Store profile</a>
+      </div>
+      <div class="hero-art">
+        <span class="hero-art-stripe" aria-hidden="true"></span>
+        <img class="mascot" src="./assets/images/mascot.webp" width="1122" height="1402"
+             alt="The KadarWorks mascot, a white character with navy accents and crossed arms." fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="assets" class="assets-section" aria-labelledby="assets-title">
+      <div class="wrap">
+        <h2 id="assets-title">Unity assets</h2>
+        <article id="horror" class="asset">
+          <figure class="asset-gallery">
+            <img class="gallery-image" id="gallery-image" src="./assets/gallery/modular.png" width="1573" height="878"
+                 alt="Nightfall’s modular menu with torn-paper buttons arranged around a purple rift."
+                 loading="lazy" decoding="async">
+            <figcaption class="gallery-caption">
+              <div class="gallery-toolbar">
+                <span>Pack screenshots</span>
+                <a id="gallery-full-size" href="./assets/gallery/modular.png" target="_blank" rel="noopener" aria-label="View full size (opens in a new tab)">View full size</a>
+              </div>
+              <ul class="gallery-options" id="gallery-options" aria-label="Choose a screenshot">
+                <li><a href="./assets/gallery/modular.png" data-preview="Nightfall’s modular menu with torn-paper buttons arranged around a purple rift." aria-current="true">Modular</a></li>
+                <li><a href="./assets/gallery/your-fonts.png" data-preview="Blackframe’s menu with custom bold lettering on a set of pink and stone panels.">Your fonts</a></li>
+                <li><a href="./assets/gallery/colors.png" data-preview="A fan of weathered menu buttons with a deep red accent on the selected option.">Colors</a></li>
+                <li><a href="./assets/gallery/animated.png" data-preview="Duskthread’s menu arranged along a purple wave, with Game Guide highlighted.">Animated</a></li>
+                <li><a href="./assets/gallery/multiple-styles.png" data-preview="Obscura’s circular layout with green highlights and options around the center.">Multiple styles</a></li>
+                <li><a href="./assets/gallery/settings.png" data-preview="The display settings screen with window mode, resolution, vertical sync, and frame rate options.">Settings</a></li>
+                <li><a href="./assets/gallery/global-volume.png" data-preview="Dread Signal’s teal menu and atmospheric corridor demonstrating Global Volume effects.">Global Volume</a></li>
+                <li><a href="./assets/gallery/load.png" data-preview="The Load showcase image featuring Hushline’s suspended green-accented menu.">Load</a></li>
+                <li><a href="./assets/gallery/save.png" data-preview="The Save showcase image featuring Riftmark’s gold-accented menu around a central frame.">Save</a></li>
+                <li><a href="./assets/gallery/credits.png" data-preview="The credits screen showing KadarWorks under Menu Design and Development.">Credits</a></li>
+              </ul>
+              <span class="visually-hidden" id="gallery-status" role="status"></span>
+            </figcaption>
+          </figure>
+          <div class="asset-copy">
+            <h3>Horror Main Menu UI Pack</h3>
+            <p>Ten animated horror layouts with matching submenus, rolling credits, and keyboard and gamepad navigation. Edit colors, type, artwork, and audio in the Inspector.</p>
+            <ul class="asset-platforms" aria-label="Compatibility">
+              <li>Unity 6.3 LTS</li>
+              <li>URP</li>
+              <li>PC</li>
+            </ul>
+            <a class="button button-outline" href="#support">Pack setup guide</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="support" class="support-section" aria-labelledby="support-title">
+      <div class="wrap support-inner">
+        <div class="support-copy">
+          <h2 id="support-title">Support</h2>
+          <p>Quick start for the Horror Main Menu UI Pack.</p>
+        </div>
+        <div class="guides">
+          <details open>
+            <summary>Install and generate a menu</summary>
+            <div class="guide-body">
+              <p>Use a Unity 6.3 LTS URP project with Unity UI and Input System. Set Active Input Handling to <strong>Input System Package (New)</strong> or <strong>Both</strong>, and import TMP Essential Resources.</p>
+              <p>Import the pack, open the target scene, and choose a preset under <strong>Tools → KadarWorks → MainMenu</strong>. Save the scene.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Customize a preset</summary>
+            <div class="guide-body">
+              <p>Select the generated preset in the Project window. Edit its <strong>Theme</strong> for colors and typography, <strong>Content</strong> for labels and actions, and <strong>Layout</strong> for placement and artwork. Assign music and menu sounds under <strong>Audio Clips</strong> on the menu controller.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Connect New Game to gameplay</summary>
+            <div class="guide-body">
+              <p>In the preset’s <strong>Game</strong> section, set <strong>New Game Flow</strong> to <strong>Open Scene</strong> and assign <strong>New Game Scene</strong>. Enable that scene in <strong>File → Build Profiles → Scene List</strong>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Preview all ten menus</summary>
+            <div class="guide-body">
+              <p>Choose <strong>Tools → KadarWorks → MainMenu → Generate Showcase Scenes</strong> and enter Play Mode. <strong>New Game</strong> opens the next showcase scene.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <h2 id="contact-title">Contact</h2>
+        <a href="mailto:kadarworks@gmail.com">kadarworks@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 KadarWorks</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
